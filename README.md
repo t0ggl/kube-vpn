@@ -2,6 +2,8 @@
 
 A minimal, Kubernetes-native WireGuard VPN sidecar container written in Go—designed from the ground up for Kubernetes Pods without Docker or Docker Compose assumptions.
 
+**Links:** [GitHub](https://github.com/t0ggl/kube-vpn) · [GHCR](https://github.com/t0ggl/kube-vpn/pkgs/container/kube-vpn) · [Issues](https://github.com/t0ggl/kube-vpn/issues)
+
 ## Why `kube-vpn`?
 
 General-purpose Docker VPN containers (like Gluetun) assume a Docker/Compose lifecycle where every container restart creates a fresh network namespace, `/etc/resolv.conf` can be rewritten freely, and the root filesystem is writable. In Kubernetes, those assumptions cause repeated operational failures:
