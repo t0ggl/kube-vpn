@@ -194,8 +194,8 @@ jobs:
           tags: |
             type=raw,value=latest,enable={{is_default_branch}}
             type=sha,format=short,prefix=sha-
-            type=semver,pattern={{version}},value=${{ steps.release.outputs.tag }}
-            type=semver,pattern={{major}}.{{minor}},value=${{ steps.release.outputs.tag }}
+            type=semver,pattern=v{{version}},value=${{ steps.release.outputs.tag }}
+            type=semver,pattern=v{{major}}.{{minor}},value=${{ steps.release.outputs.tag }}
 
       - name: Build and push container image
         if: steps.release.outputs.tag != ''
